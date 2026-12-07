@@ -40,35 +40,16 @@ With hands-on experience in **Unity**, I specialize in designing engaging **2D g
   </picture>
 </h3>
 
-<p><a href="https://oliverrr100.itch.io/shape-survivor"><picture><source media="(max-width: 600px)" srcset="assets/card-shape-survivor-m.webp"><img src="assets/card-shape-survivor.webp" alt="Shape Survivor, a 2D survival game made with Unity and C#. Looping gameplay footage: a mint square auto-fires at waves of red squares." width="100%"></picture></a></p>
+<p align="center">
+  <a href="https://oliverrr100.itch.io/shape-survivor"><picture><source media="(max-width: 600px)" srcset="assets/tile-shape-survivor-m.webp"><img src="assets/tile-shape-survivor.webp" alt="Shape Survivor, a 2D survival game made with Unity and C#: last as long as you can against a horde of zombies that keep duplicating. Looping gameplay footage. Play it on itch.io." width="49%"></picture></a>
+  <a href="https://oliverrr100.itch.io/tps-lone-hero"><picture><source media="(max-width: 600px)" srcset="assets/tile-lone-hero-m.webp"><img src="assets/tile-lone-hero.webp" alt="Lone Hero, a 3D third-person stealth and action shooter made with Unity 2022.3 and C#: stranded in an alien arena, find the key items and the exit. Looping gameplay footage. Play it on itch.io." width="49%"></picture></a>
+</p>
+<p align="center">
+  <a href="https://oliverrr100.itch.io/cat-runner"><picture><source media="(max-width: 600px)" srcset="assets/tile-cat-runner-m.webp"><img src="assets/tile-cat-runner.webp" alt="Cat Runner, a 2D endless runner made with Unity and C#: keep the cat running and chase the high score as the world speeds up. Looping gameplay footage. Play it on itch.io." width="49%"></picture></a>
+  <a href="https://www.roblox.com/games/78230383558184/Away-From-PEAK"><picture><source media="(max-width: 600px)" srcset="assets/tile-away-from-peak-m.webp"><img src="assets/tile-away-from-peak.webp" alt="Away From Peak, a 3D multiplayer escape game made in Roblox Studio with Luau: rush down a crumbling Mount Krakatau before it erupts. Looping gameplay footage. Play it on Roblox." width="49%"></picture></a>
+</p>
 
-A single-player survival game where you try to last as long as you can against a growing horde of zombies that keep duplicating.
-
-Play it on [itch.io](https://oliverrr100.itch.io/shape-survivor) or read the code on [GitHub](https://github.com/Oliverr100/ShapeSurvival_Project).
-
-<br>
-
-<p><a href="https://oliverrr100.itch.io/tps-lone-hero"><picture><source media="(max-width: 600px)" srcset="assets/card-lone-hero-m.webp"><img src="assets/card-lone-hero.webp" alt="Lone Hero, a 3D stealth and action shooter made with Unity 2022.3 and C#. Looping gameplay footage." width="100%"></picture></a></p>
-
-A fast-paced third-person stealth and action-shooter prototype built in Unity 2022.3. Stranded in an isolated alien arena and vastly outnumbered, you balance tense line-of-sight stealth with high-stakes projectile combat to secure key items and find the exit.
-
-Play it on [itch.io](https://oliverrr100.itch.io/tps-lone-hero) or read the code on [GitHub](https://github.com/Oliverr100/3D-TPS_LoneHero).
-
-<br>
-
-<p><a href="https://oliverrr100.itch.io/cat-runner"><picture><source media="(max-width: 600px)" srcset="assets/card-cat-runner-m.webp"><img src="assets/card-cat-runner.webp" alt="Cat Runner, a 2D endless runner made with Unity and C#. Looping gameplay footage of a cat running across platforms." width="100%"></picture></a></p>
-
-An addictive endless runner starring an adorable, hat-sporting cat. Keep running, stay on the platforms and chase the highest score, but the further you go, the faster the world moves.
-
-Play it on [itch.io](https://oliverrr100.itch.io/cat-runner) or read the code on [GitHub](https://github.com/Oliverr100/CatRunner).
-
-<br>
-
-<p><a href="https://www.roblox.com/games/78230383558184/Away-From-PEAK"><picture><source media="(max-width: 600px)" srcset="assets/card-away-from-peak-m.webp"><img src="assets/card-away-from-peak.webp" alt="Away From Peak, a 3D multiplayer escape game made in Roblox Studio with Luau. Looping gameplay footage: a runner leaves the plane wreck and heads down Mount Krakatau past a camp and over a crumbling bridge while the eruption countdown runs." width="100%"></picture></a></p>
-
-A 3D physics-based multiplayer escape game built natively in Roblox Studio with Luau. Subverting traditional "ragebait" climbers, players must rush *down* a steep, crumbling Mount Krakatau to escape a fast-pursuing lethal lava wall.
-
-Play it on [Roblox](https://www.roblox.com/games/78230383558184/Away-From-PEAK).
+<p align="center">Click a game to play it. Source code: <a href="https://github.com/Oliverr100/ShapeSurvival_Project">Shape Survivor</a> · <a href="https://github.com/Oliverr100/3D-TPS_LoneHero">Lone Hero</a> · <a href="https://github.com/Oliverr100/CatRunner">Cat Runner</a></p>
 
 <br>
 
