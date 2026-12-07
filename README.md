@@ -64,11 +64,11 @@ Play it on [itch.io](https://oliverrr100.itch.io/cat-runner) or read the code on
 
 <br>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/card-away-from-peak-m.webp"><img src="assets/card-away-from-peak.webp" alt="Away From Peak, a 3D multiplayer escape game in development in Roblox Studio with Luau. An illustration, not gameplay: a runner leaps down a crumbling mountain while a lava wall chases." width="100%"></picture></p>
+<p><a href="https://www.roblox.com/games/78230383558184/Away-From-PEAK"><picture><source media="(max-width: 600px)" srcset="assets/card-away-from-peak-m.webp"><img src="assets/card-away-from-peak.webp" alt="Away From Peak, a 3D multiplayer escape game made in Roblox Studio with Luau. Looping gameplay footage: a runner leaves the plane wreck and heads down Mount Krakatau past a camp and over a crumbling bridge while the eruption countdown runs." width="100%"></picture></a></p>
 
 A 3D physics-based multiplayer escape game built natively in Roblox Studio with Luau. Subverting traditional "ragebait" climbers, players must rush *down* a steep, crumbling Mount Krakatau to escape a fast-pursuing lethal lava wall.
 
-*In development. The animation above is an illustration of the idea, drawn for this page. It is not gameplay footage.*
+Play it on [Roblox](https://www.roblox.com/games/78230383558184/Away-From-PEAK).
 
 <br>
 
