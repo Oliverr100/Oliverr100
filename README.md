@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/hero-m.svg">
-    <img src="assets/hero.svg" alt="Oliver Tong, game programmer. 2D gameplay loops, core mechanics and interactive systems. Now expanding into 3D. Beside the name, a mint square from Shape Survivor auto-aims at red squares that keep duplicating, with a survival timer and kill counter. Status: now building Away From Peak." width="100%">
+    <img src="assets/hero.svg" alt="Oliver Tong, game programmer. Gameplay loops, core mechanics and interactive systems. 2D and 3D games in Unity and Roblox Studio. Beside the name, a mint square from Shape Survivor auto-aims at red squares that keep duplicating, with a survival timer and kill counter. Status: Away From Peak is out now." width="100%">
   </picture>
 </p>
 
@@ -23,13 +23,13 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/player-card-m.svg">
-    <img src="assets/player-card.svg" alt="Player card for Oliver Tong, styled like the Unity Inspector window. Role: game programmer. University: Bina Nusantara University. Program: Game Application and Technology. Specialty: 2D gameplay loops and core mechanics. Learning: 3D game design." width="100%">
+    <img src="assets/player-card.svg" alt="Player card for Oliver Tong, styled like the Unity Inspector window. Role: game programmer. University: Bina Nusantara University. Program: Game Application and Technology. Specialty: gameplay loops and core mechanics. Shipped: 4 games, in 2D and 3D." width="100%">
   </picture>
 </p>
 
 Hi, I'm Oliver! I'm a **Game Application & Technology** student at **Bina Nusantara University**, passionate about game design and player experience.
 
-With hands-on experience in **Unity**, I specialize in designing engaging **2D gameplay loops**, core mechanics and interactive systems, and I'm actively expanding my skills into **3D game design**.
+With hands-on experience in **Unity** and **Roblox Studio**, I design engaging **gameplay loops**, core mechanics and interactive systems in both **2D** and **3D**. My latest game, **Away From Peak**, is a multiplayer escape game on Roblox.
 
 <br>
 
@@ -41,15 +41,15 @@ With hands-on experience in **Unity**, I specialize in designing engaging **2D g
 </h3>
 
 <p align="center">
-  <a href="https://oliverrr100.itch.io/shape-survivor"><picture><source media="(max-width: 600px)" srcset="assets/tile-shape-survivor-m.webp"><img src="assets/tile-shape-survivor.webp" alt="Shape Survivor, a 2D survival game made with Unity and C#: last as long as you can against a horde of zombies that keep duplicating. Looping gameplay footage. Play it on itch.io." width="49%"></picture></a>
+  <a href="https://www.roblox.com/games/78230383558184/Away-From-PEAK"><picture><source media="(max-width: 600px)" srcset="assets/tile-away-from-peak-m.webp"><img src="assets/tile-away-from-peak.webp" alt="Away From Peak, a 3D multiplayer escape game made in Roblox Studio with Luau: rush down a crumbling Mount Krakatau before it erupts. Looping gameplay footage. Play it on Roblox." width="49%"></picture></a>
   <a href="https://oliverrr100.itch.io/tps-lone-hero"><picture><source media="(max-width: 600px)" srcset="assets/tile-lone-hero-m.webp"><img src="assets/tile-lone-hero.webp" alt="Lone Hero, a 3D third-person stealth and action shooter made with Unity 2022.3 and C#: stranded in an alien arena, find the key items and the exit. Looping gameplay footage. Play it on itch.io." width="49%"></picture></a>
 </p>
 <p align="center">
+  <a href="https://oliverrr100.itch.io/shape-survivor"><picture><source media="(max-width: 600px)" srcset="assets/tile-shape-survivor-m.webp"><img src="assets/tile-shape-survivor.webp" alt="Shape Survivor, a 2D survival game made with Unity and C#: last as long as you can against a horde of zombies that keep duplicating. Looping gameplay footage. Play it on itch.io." width="49%"></picture></a>
   <a href="https://oliverrr100.itch.io/cat-runner"><picture><source media="(max-width: 600px)" srcset="assets/tile-cat-runner-m.webp"><img src="assets/tile-cat-runner.webp" alt="Cat Runner, a 2D endless runner made with Unity and C#: keep the cat running and chase the high score as the world speeds up. Looping gameplay footage. Play it on itch.io." width="49%"></picture></a>
-  <a href="https://www.roblox.com/games/78230383558184/Away-From-PEAK"><picture><source media="(max-width: 600px)" srcset="assets/tile-away-from-peak-m.webp"><img src="assets/tile-away-from-peak.webp" alt="Away From Peak, a 3D multiplayer escape game made in Roblox Studio with Luau: rush down a crumbling Mount Krakatau before it erupts. Looping gameplay footage. Play it on Roblox." width="49%"></picture></a>
 </p>
 
-<p align="center">Click a game to play it. Source code: <a href="https://github.com/Oliverr100/ShapeSurvival_Project">Shape Survivor</a> · <a href="https://github.com/Oliverr100/3D-TPS_LoneHero">Lone Hero</a> · <a href="https://github.com/Oliverr100/CatRunner">Cat Runner</a></p>
+<p align="center">Click a game to play it. Source code: <a href="https://github.com/Oliverr100/3D-TPS_LoneHero">Lone Hero</a> · <a href="https://github.com/Oliverr100/ShapeSurvival_Project">Shape Survivor</a> · <a href="https://github.com/Oliverr100/CatRunner">Cat Runner</a></p>
 
 <br>
 
