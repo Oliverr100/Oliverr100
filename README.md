@@ -19,7 +19,7 @@
 
 - One escape across four chapters on Krakatau in 1883: the plane crash site, the erupting volcano, the fog forest and the tsunami coast.
 - Survival systems: running drains energy, camps heal you and save your progress, and hazards like lightning strikes and crumbling bridges keep you moving.
-- Play solo or with friends in Race or Together mode, using private rooms with codes, plus a spectator mode for watching live runs.
+- Rooms for up to 10 players, private with a code or open to anyone. Escape side by side in Together mode, or shove and sabotage your rivals in Race mode. A spectator mode shows live runs.
 - Three difficulties, results graded from D to S, 13 feats to unlock, and a UI that also works on phones.
 - Made with friends, who built parts of the map and the health and energy bars.
 
