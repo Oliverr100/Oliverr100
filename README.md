@@ -7,7 +7,7 @@
 </p>
 <p align="center">
   <a href="https://oliverrr100.itch.io/shape-survivor"><picture><source media="(max-width: 600px)" type="image/avif" srcset="assets/tile-shape-survivor-m.avif"><source media="(max-width: 600px)" srcset="assets/tile-shape-survivor-m.webp"><source type="image/avif" srcset="assets/tile-shape-survivor.avif"><img src="assets/tile-shape-survivor.webp" alt="Shape Survivor, a 2D survival game made with Unity 6 and C#: dodge and shoot a swarm of red shapes that keeps growing, and last as long as you can. Looping gameplay footage. Play it on itch.io." width="49%"></picture></a>
-  <a href="https://oliverrr100.itch.io/cat-runner"><picture><source media="(max-width: 600px)" type="image/avif" srcset="assets/tile-cat-runner-m.avif"><source media="(max-width: 600px)" srcset="assets/tile-cat-runner-m.webp"><source type="image/avif" srcset="assets/tile-cat-runner.avif"><img src="assets/tile-cat-runner.webp" alt="Cat Runner, a 2D endless runner made with Unity 2022.3 and C#: keep the cat running, grab coins and earn paw stamps while the world speeds up. Looping gameplay footage. Play it on itch.io." width="49%"></picture></a>
+  <a href="https://oliverrr100.itch.io/cat-runner"><picture><source media="(max-width: 600px)" type="image/avif" srcset="assets/tile-cat-runner-m.avif"><source media="(max-width: 600px)" srcset="assets/tile-cat-runner-m.webp"><source type="image/avif" srcset="assets/tile-cat-runner.avif"><img src="assets/tile-cat-runner.webp" alt="Cat Runner, a 2D endless runner made with Unity 2022.3 and C#: keep the cat running, grab coins and earn paw stamps while the enemies get faster. Looping gameplay footage. Play it on itch.io." width="49%"></picture></a>
   <br>
   <a href="https://oliverrr100.itch.io/shape-survivor"><picture><source media="(max-width: 600px)" srcset="assets/btn-shape-survivor-play-m.svg"><img src="assets/btn-shape-survivor-play.svg" alt="Play Shape Survivor on itch.io" width="24.5%"></picture></a><a href="https://github.com/Oliverr100/ShapeSurvival_Project"><picture><source media="(max-width: 600px)" srcset="assets/btn-shape-survivor-code-m.svg"><img src="assets/btn-shape-survivor-code.svg" alt="Shape Survivor source code on GitHub" width="24.5%"></picture></a>
   <a href="https://oliverrr100.itch.io/cat-runner"><picture><source media="(max-width: 600px)" srcset="assets/btn-cat-runner-play-m.svg"><img src="assets/btn-cat-runner-play.svg" alt="Play Cat Runner on itch.io" width="24.5%"></picture></a><a href="https://github.com/Oliverr100/CatRunner"><picture><source media="(max-width: 600px)" srcset="assets/btn-cat-runner-code-m.svg"><img src="assets/btn-cat-runner-code.svg" alt="Cat Runner source code on GitHub" width="24.5%"></picture></a>
@@ -43,7 +43,7 @@ More in the [project README](https://github.com/Oliverr100/3D-TPS_LoneHero).
 <br>
 
 - An abstract `Character` base class shared by the player and the enemies, each with its own `TakeDamage()`.
-- A spawner that rings the player with enemies and cuts the delay between spawns from 2 seconds to 0.3, so the pressure keeps rising.
+- A spawner that rings the player with enemies and cuts the delay between spawns from 2 seconds to 0.2, so the pressure keeps rising.
 - Cursor aiming through the Input System, combos for quick kills, and medals at 10, 20, 30, 45 and 60 seconds.
 - Game feel: a neon grid that bends around every blast, music in four layers that builds up as you survive, and a results card with your saved best time.
 
@@ -55,7 +55,7 @@ More in the [project README](https://github.com/Oliverr100/ShapeSurvival_Project
 <summary><b>Cat Runner</b> &nbsp;·&nbsp; how it's built</summary>
 <br>
 
-- An endless level built from 20-unit chunks in several designs, spawned ahead of the cat, removed behind it and never the same twice in a row.
+- An endless level built from 45-unit chunks in several designs, spawned ahead of the cat, removed behind it and never the same twice in a row.
 - Patrolling and flying enemies that get faster every 3 coins, shown on a speed meter.
 - Paw stamps at 5, 10, 20, 30 and 50 coins, and a results card with your saved high score.
 - Game feel: Cinemachine camera shake, squash and stretch, score pops, and a slow-motion death.
